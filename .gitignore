@@ -1,0 +1,10 @@
+# .gitignore
+
+
+# logs
+logs
+*.log
+npm-debug.log*
+
+# dependency
+node_modules/
